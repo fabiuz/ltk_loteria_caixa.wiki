@@ -1,7 +1,4 @@
-## ltk_loteria_caixa
-***
-
-## Repositório com os sql necessários pra criar as tabelas, views, triggers e funções, utilizados para analisar os jogos da caixa, no momento, somente o jogo da lotofacil, e parcialmente, da lotomania.
+Repositório com os sql necessários pra criar as tabelas, views, triggers e funções, utilizados para analisar os jogos da caixa, no momento, somente o jogo da lotofacil, e parcialmente, da lotomania.
 Autor: Fábio Moura de Oliveira
 
 Estes tabelas sãos utilizada em um programa, criado em freepascal/Lazarus que faz a anaĺise dos resultados da lotofacil.
